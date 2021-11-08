@@ -1,8 +1,9 @@
-Partiendo con el plugin principal, este corre en todas las modalidades y cuenta con distintos módulos que se encargan de algunas de las funciones más importantes y generales del servidor.
+Este es el plugin principal del servidor, se encuentra en todas las modalidades y se encarga de funciones que aplican a todas las modalidades.
 
 ***
 
 ## Módulos
+El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
 
 **PATCH**
 > Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
