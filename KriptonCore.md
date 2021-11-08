@@ -19,7 +19,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 > Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
 > * `vanish-world-change:` checkear si el usuario debería mantener el vanish al cambiar de mundo.
 > * `end-gateway-suffocation:` teletransportar al usuario al bloque más alto cuando este usa un endgateway.
-> * `chest-shop-confirmation:` agregar una confirmación al utilizar un ChestShop para evitar estafas molestas.
+> * `chest-shop-confirmation:` agregar una confirmación al utilizar un ChestShop para evitar estafas molestas. (Require ChestShop)
 
 ⠀
 
@@ -66,7 +66,7 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 
 ⠀
 
-**VOTE**
+**VOTE** (Require Votifier o NuVotifier)
 > Encargado de otorgar los premios cada vez que un usuario vota en alguna de las páginas asociadas y al mismo tiempo del vote party donde selecciona a un usuario aleatorio cada x cantidad de votos para dar un premio especial.
 
 ⠀
@@ -82,3 +82,27 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 ⠀
 
 ## Comandos
+Una descripción de todos los comandos disponibles en el plugin.
+
+⠀
+
+**`/kriptoncore`**
+> Este es el comando principal del plugin, los argumentos son los siguientes:
+
+* `dev` Ver descripción y creador del plugin.
+  * **Permiso:** _`No tiene permiso requerido.`_
+
+* `help` Ver página descriptiva de comandos.
+  * **Permiso:** `kriptoncore.core`
+
+* `reload` Recargar las configuraciones y módulos del plugin.
+  * **Permiso:** `kriptoncore.core.reload`
+
+* `uptime` Ver el tiempo encendido que tiene el servidor.
+  * **Permiso:** `kriptoncore.core.uptime`
+
+* `info <usuario>` Ver UUID y fecha de ingreso del usuario.
+  * **Permiso:** `kriptoncore.core.info`
+
+* `slots <cantidad>` Modificar los slots del servidor.
+  * **Permiso:** `kriptoncore.core.slots`
