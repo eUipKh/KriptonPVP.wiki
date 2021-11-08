@@ -1,3 +1,4 @@
+## Información
 Este es el plugin principal del servidor, se encuentra en todas las modalidades y se encarga de funciones que aplican a todas las modalidades.
 
 ***
