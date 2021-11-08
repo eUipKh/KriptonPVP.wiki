@@ -1,6 +1,8 @@
-## KriptonCore
+# KriptonCore
 
-Partiendo con el plugin principal, este corre en todas las modalidades y cuenta con distintos módulos que se encargan de algunas de las funciones más importantes del servidor, los módulos con los que cuenta el core son los siguientes:
+Partiendo con el plugin principal, este corre en todas las modalidades y cuenta con distintos módulos que se encargan de algunas de las funciones más importantes y generales del servidor.
+
+### Módulos actuales
 
 * **PATCH:** son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
   * **vanish-world-change:** checkear si el usuario debería mantener el vanish al cambiar de mundo.
