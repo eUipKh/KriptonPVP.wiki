@@ -1,6 +1,6 @@
 [**Inicio**](https://github.com/eUipKh/KriptonPVP/wiki)
 
-**Plugins**
+**Custom**
 
 * [**KriptonLogin**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonLogin)
 * [**KriptonHub**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonHub)
