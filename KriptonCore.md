@@ -308,8 +308,8 @@ Una descripción de todos los comandos disponibles en el plugin.
 
 ⠀
 
-## **`/vote`** — Permiso: `kriptoncore.whitelist `
-> **NOTA:** Requiere que el módulo `VOTE` se encuentre habilitado.
+## **`/whitelist`** — Permiso: `kriptoncore.whitelist `
+> **NOTA:** Requiere que el módulo `WHITELIST` se encuentre habilitado.
 
 > Comando para configurar la whitelist votos, los argumentos son los siguientes:
 
@@ -332,3 +332,12 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`remove <usuario>`**
   * **Descripción:** Remover a un usuario de la whitelist.
   * **Permiso:** `kriptoncore.whitelist.remove`
+
+⠀
+
+## **`/forcewarp`** — Permiso: `essentials.warp.others`
+> Comando para teletransportar sin cooldown a un usuario a un warp, se acopla a Essentials por lo que todo lo relacionado con los lugares se debe hacer utilizado los comandos de Essentials, los argumentos son los siguientes:
+
+### * **`<usuario> <warp>`**
+  * **Descripción:** Teletransportar a un usuario a un warp específico.
+  * **Permiso:** `essentials.warp.others`
