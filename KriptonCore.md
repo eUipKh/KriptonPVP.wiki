@@ -9,7 +9,7 @@ El plugin se encuentra dividido en módulos que pueden ser desactivados o activa
 
 **¿Cómo activar o desactivar un módulo completamente?**
 
-Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a _true_ para activar o _false_ para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
+Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a **_true_** para activar o **_false_** para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
 
 ⠀
 
