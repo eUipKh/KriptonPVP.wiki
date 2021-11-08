@@ -86,9 +86,13 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 ⠀
 
 # Comandos
-Una descripción de todos los comandos disponibles en el plugin.
+Antes de comenzar aclarar unos puntos importantes para entender el significado de algunos argumentos:
 
-⠀
+  * **[ ]** `Estos corchetes significa que el argumento es opcional.`
+  * **<>** `Estas llaves significan que el argumento es obligatorio.`
+  * **-s** `Este argumento opcional significa que tu nombre no será enviado al usuario al momento de ejecutar el comando.`
+
+Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin:
 
 ## **`/kriptoncore`** — Permiso: `kriptoncore.core`
 > Este es el comando principal del plugin, los argumentos son los siguientes:
@@ -110,7 +114,7 @@ Una descripción de todos los comandos disponibles en el plugin.
   * **Permiso:** `kriptoncore.core.uptime`
 
 ### * **`info <usuario>`**
-  * **Descripción:** Ver UUID y fecha de ingreso del usuario.
+  * **Descripción:** Ver UUID y fecha de ingreso de un usuario.
   * **Permiso:** `kriptoncore.core.info`
 
 ### * **`slots <cantidad>`**
@@ -141,7 +145,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/emoji`** — Permiso: `kriptoncore.emoji`
 > **NOTA:** Requiere que el módulo `EMOJI` se encuentre habilitado.
 
-> Comando para los emojis de usuarios, los argumentos son los siguientes:
+> Comando de los emojis, los argumentos son los siguientes:
 
 ### * **`-remove [usuario]`**
   * **Descripción:** Remover tu propio emoji o el de otro usuario.
@@ -154,7 +158,7 @@ Una descripción de todos los comandos disponibles en el plugin.
   * **Permiso para otro usuario:** `kriptoncore.emoji.display`
 
 ### * **`-other <usuario> <emoji>`**
-  * **Descripción:** Cambiar el emoji de otro usuario.
+  * **Descripción:** Cambiar el emoji de un usuario.
   * **Permiso:** `kriptoncore.emoji.others`
 
 ### * **`<emoji>`**
@@ -163,7 +167,7 @@ Una descripción de todos los comandos disponibles en el plugin.
   * **Permiso colores:** `kriptoncore.emoji.color`
   * **Permiso hexadecimal:** `kriptoncore.emoji.hex`
   * **Permiso formatos:** `kriptoncore.emoji.format`
-  * **Permiso magic:** `kriptoncore.emoji.magic`
+  * **Permiso formato magic:** `kriptoncore.emoji.magic`
   * **Permiso bypass blacklist:** `kriptoncore.emoji.blacklist`
   * **Permiso más caracteres:** `kriptoncore.emoji.longer`
   * **Permiso caracteres sin límites:** `kriptoncore.emoji.bypass`
@@ -173,15 +177,15 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/hub`** — Permiso: `kriptoncore.hub`
 > **NOTA:** Requiere que el módulo `HUB` se encuentre habilitado.
 
-> Comando para teletransportar al lobby, los argumentos son los siguientes:
+> Comando del hub, los argumentos son los siguientes:
 
-### * **_`Sin argumento`_**
-  * **Descripción:** Ir al lobby configurado.
+### * **_`*Sin argumentos*`_**
+  * **Descripción:** Teletransportarse al lobby.
   * **Permiso:** `kriptoncore.hub`
-  * **Permiso sin cooldown:** `kriptoncore.hub.bypass`
+  * **Permiso bypass cooldown:** `kriptoncore.hub.bypass`
 
 ### * **`<usuario> [-s]`**
-  * **Descripción:** Mandar a otro usuario al lobby.
+  * **Descripción:** Mandar a un usuario al lobby.
   * **Permiso:** `kriptoncore.hub.others`
 
 ⠀
@@ -189,14 +193,14 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/meta`** — Permiso: `kriptoncore.meta`
 > **NOTA:** Requiere que el módulo `META` se encuentre habilitado.
 
-> Comando para configurar metas, los argumentos son los siguientes:
+> Comando de los metas, los argumentos son los siguientes:
 
 ### * **`list`**
   * **Descripción:** Ver todos los metas creados.
   * **Permiso:** `kriptoncore.meta.list`
 
 ### * **`create <id> <data>`**
-  * **Descripción:** Crear un meta con un dato específico. 
+  * **Descripción:** Crear un meta con datos. 
   * **Permiso:** `kriptoncore.meta.create`
 
 ### * **`remove <id>`**
@@ -212,31 +216,31 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/phantom`** — Permiso: `kriptoncore.phantom`
 > **NOTA:** Requiere que el módulo `PHANTOM` se encuentre habilitado.
 
-> Comando para activar o desactivar modo sin fantasmas, los argumentos son los siguientes:
+> Comando de los fantasmas, los argumentos son los siguientes:
 
-### * **_`Sin argumento`_**
+### * **_`*Sin argumentos*`_**
   * **Descripción:** Activar o desactivar modo sin fantasmas.
   * **Permiso:** `kriptoncore.phantom`
 
 ### * **`<usuario> [-s]`**
-  * **Descripción:** Cambiar el modo a un usuario.
+  * **Descripción:** Activar o desactivar modo sin fantasmas a un usuario.
   * **Permiso:** `kriptoncore.phantom.others`
 
 ⠀
 
 ## **`/ping`** — Permiso: `kriptoncore.ping`
-> Comando para ver la latencia del servidor, los argumentos son los siguientes:
+> Comando de la latencia, los argumentos son los siguientes:
 
-### * **_`Sin argumento`_**
-  * **Descripción:** Ver la latencia con el servidor.
+### * **_`*Sin argumentos*`_**
+  * **Descripción:** Ver tu latencia con el servidor.
   * **Permiso:** `kriptoncore.ping`
 
 ### * **`<usuario>`**
-  * **Descripción:** Ver la latencia de un usuario específico.
+  * **Descripción:** Ver la latencia de un usuario con el servidor.
   * **Permiso:** `kriptoncore.ping.others`
 
 ### * **`-everyone`**
-  * **Descripción:** Ver la latencia de todos los usuarios conectados.
+  * **Descripción:** Ver la latencia de todos los usuarios con el servidor.
   * **Permiso:** `kriptoncore.ping.everyone`
 
 ⠀
@@ -244,18 +248,18 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/restart`** — Permiso: `kriptoncore.restart`
 > **NOTA:** Requiere que el módulo `RESTART` se encuentre habilitado.
 
-> Comando para ver configurar el reinicio, los argumentos son los siguientes:
+> Comando del reinicio automático, los argumentos son los siguientes:
 
 ### * **_`Sin argumento`_**
   * **Descripción:** Ver información del próximo reinicio.
   * **Permiso:** `kriptoncore.restart`
 
 ### * **`set <7h, 30m, etc>`**
-  * **Descripción:** Cambiar el próximo reinicio.
+  * **Descripción:** Cambiar el tiempo para el próximo reinicio.
   * **Permiso:** `kriptoncore.restart.set`
 
 ### * **`show <usuario> [-s]`**
-  * **Descripción:** Mostrar el próximo reinicio a un usuario específico.
+  * **Descripción:** Mostrar el próximo reinicio a un usuario.
   * **Permiso:** `kriptoncore.restart.others`
 
 ### * **`broadcast [-s]`**
@@ -268,7 +272,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 > Comando para montar a un usuario, los argumentos son los siguientes:
 
 ### * **`<usuario> [-s]`**
-  * **Descripción:** Montar a un usuario.
+  * **Descripción:** Subirte a la cabeza de un usuario.
   * **Permiso:** `kriptoncore.ride`
 
 ⠀
@@ -276,9 +280,9 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/vote`** — Permiso: `kriptoncore.vote`
 > **NOTA:** Requiere que el módulo `VOTE` se encuentre habilitado.
 
-> Comando para configurar los votos, los argumentos son los siguientes:
+> Comando de los votos, los argumentos son los siguientes:
 
-### * **_`Sin argumento`_**
+### * **_`*Sin argumentos*`_**
   * **Descripción:** Ver información de los votos.
   * **Permiso:** `kriptoncore.vote`
 
@@ -287,20 +291,20 @@ Una descripción de todos los comandos disponibles en el plugin.
   * **Permiso:** `kriptoncore.vote`
 
 ### * **`fake [usuario]`**
-  * **Descripción:** Crear un voto falso.
+  * **Descripción:** Crear un voto falso en el servidor.
   * **Permiso:** `kriptoncore.vote.fake`
 
 ### * **`set <cantidad>`**
-  * **Descripción:** Cambiar los votos a cierta cantidad.
+  * **Descripción:** Cambiar los votos actuales a cierta cantidad.
   * **Permiso:** `kriptoncore.vote.set`
-
-### * **`show <usuario> [-s]`**
-  * **Descripción:** Mostrar información de los votos a un usuario específico.
-  * **Permiso:** `kriptoncore.restart.others`
 
 ### * **`winners`**
   * **Descripción:** Ver los últimos ganadores del vote party.
   * **Permiso:** `kriptoncore.vote.winners`
+
+### * **`show <usuario> [-s]`**
+  * **Descripción:** Mostrar información de los votos a un usuario específico.
+  * **Permiso:** `kriptoncore.restart.others`
 
 ### * **`broadcast [-s]`**
   * **Descripción:** Mostrar información de los votos a todo el servidor.
@@ -311,7 +315,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/whitelist`** — Permiso: `kriptoncore.whitelist `
 > **NOTA:** Requiere que el módulo `WHITELIST` se encuentre habilitado.
 
-> Comando para configurar la whitelist votos, los argumentos son los siguientes:
+> Comando de la whitelist, los argumentos son los siguientes:
 
 ### * **`on`**
   * **Descripción:** Activar la whitelist.
@@ -336,8 +340,8 @@ Una descripción de todos los comandos disponibles en el plugin.
 ⠀
 
 ## **`/forcewarp`** — Permiso: `essentials.warp.others`
-> Comando para teletransportar sin cooldown a un usuario a un warp, se acopla a Essentials por lo que todo lo relacionado con los warps y mensajes se debe hacer utilizado los comandos de Essentials, los argumentos son los siguientes:
+> Comando para teletransportar a un usuario sin tiempo de espera al warp seleccionado, este comando se acopla a Essentials por lo que todo lo relacionado con los warps y mensajes se debe modificar con Essentials, los argumentos son los siguientes:
 
 ### * **`<usuario> <warp>`**
-  * **Descripción:** Teletransportar a un usuario a un warp específico.
+  * **Descripción:** Teletransportar sin tiempo de espera a un usuario.
   * **Permiso:** `essentials.warp.others`
