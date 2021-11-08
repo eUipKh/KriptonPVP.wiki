@@ -20,12 +20,12 @@ Partiendo con el plugin principal, este corre en todas las modalidades y cuenta 
 
 * **META:** este modulo permite crear metas o variables globales que luego pueden ser usados en cualqueir parte del plugin usando un placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza para información mostrada en hologramas o scoreboard con el fin de actualizarla rápidamente sin la necesidad de tener acceso al archivo de configuración.
 
-* **PHANTOM:**
+* **PHANTOM:** permite a los usuarios entrar a un modo libre de fantasmas, de esta forma los usuarios no necesitan estar durmiendo cada 3 días.
 
-* **RESTART:**
+* **RESTART:** encargado de los reinicios automáticos de la modalidad, también cuenta con la función de poder desactivar plugins antes de mandar a los usuarios al lobby de esta forma evitar problemas con algunos plugins como el combat log y otros.
 
-* **TABLIST:**
+* **TABLIST:** se encarga del tabulador de la modalidad, tambien cuenta con una funcion para miembros del staff donde pueden ver la cantidad de usuarios en vanish.
 
-* **VOTE:**
+* **VOTE:** encargado de otorgar los premios cada vez que un usuario vota en alguna de las páginas asociadas y al mismo tiempo del vote party donde selecciona a un usuario aleatorio cada x cantidad de votos.
 
-* **WHITELIST:**
+* **WHITELIST:** es un sistema de whitelist custom, este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
