@@ -5,9 +5,11 @@ Este es el plugin principal del servidor, se encuentra en todas las modalidades 
 ## Módulos
 El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
 
-¿Cómo activar o desactivar un módulo completamente?
+**¿Cómo activar o desactivar un módulo completamente?**
 
 Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a true para activar o `false` para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
+
+**Ahora una breve descripción de las funciones de cada uno de los módulos:**
 
 **PATCH**
 > Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
