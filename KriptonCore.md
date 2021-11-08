@@ -2,7 +2,7 @@ Partiendo con el plugin principal, este corre en todas las modalidades y cuenta 
 
 ***
 
-## Módulos actuales
+## Módulos
 
 ### **PATCH**
 > Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
@@ -46,4 +46,4 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 
 ***
 
-## Comandos actuales
+## Comandos
