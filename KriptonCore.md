@@ -8,15 +8,15 @@ El plugin se encuentra dividido en módulos que pueden ser desactivados o activa
 
 ⠀
 
-**¿Cómo activar o desactivar un módulo completamente?**
+## **¿Cómo activar o desactivar un módulo completamente?**
 
 Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a **_true_** para activar o **_false_** para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
 
 ⠀
 
-**Ahora una breve descripción de las funciones de cada uno de los módulos:**
+## **Ahora una breve descripción de las funciones de cada uno de los módulos:**
 
-**PATCH**
+### **PATCH**
 > Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
 > * `vanish-world-change:` checkear si el usuario debería mantener el vanish al cambiar de mundo.
 > * `end-gateway-suffocation:` teletransportar al usuario al bloque más alto cuando este usa un endgateway.
@@ -24,55 +24,55 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 
 ⠀
 
-**ANVIL**
+### **ANVIL**
 > Permite crear yunques de uso infinito, utilizado en zonas VIP con el fin de no tener que preocuparse de reponer yunques cada vez que se rompan.
 
 ⠀
 
-**COMMAND**
+### **COMMAND**
 > Este módulo cumple dos funciones importantes relacionadas con comandos en el servidor, estas son:
 > * `blocker:` bloquear comandos y sintaxis (`/essestials:`) de manera efectiva ya que, solo se agrega un comando para bloquear todas sus variables.
 > * `tabcomplete:` encargado del autocompletado de comandos que se muestran a los usuarios, al igual que con el blocker solo es necesario agregar un comando y todas sus variantes son agregadas automáticamente.
 
 ⠀
 
-**EMOJI**
+### **EMOJI**
 > Función cosmética que permite a ciertos usuarios poder seleccionar un emoji, este puede ser utilizado en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza en el tabulador.
 
 ⠀
 
-**HUB**
+### **HUB**
 > Permite a los usuarios teletransportarse al lobby utilizando un comando, este comando puede tener o no un tiempo de calentamiento.
 
 ⠀
 
-**META**
+### **META**
 > Este modulo permite crear variables globales que luego pueden ser usados en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza para información mostrada en hologramas, scoreboard, etc. con el fin de actualizar la información rápidamente sin la necesidad de tener acceso al archivo de configuración.
 
 ⠀
 
-**PHANTOM**
+### **PHANTOM**
 > Permite ciertos usuarios entrar a un modo libre de fantasmas, de esta forma los usuarios no necesitan estar durmiendo cada 3 días para librarse de esto.
 
 ⠀
 
-**RESTART**
+### **RESTART**
 > Encargado de los reinicios automáticos de la modalidad, también cuenta con la función de poder desactivar plugins antes de mandar a los usuarios al lobby para así evitar problemas con algunos plugins como el combat log y otros.
 
 ⠀
 
-**TABLIST**
+### **TABLIST**
 > Se encarga del tabulador de la modalidad, también cuenta con una función para miembros del staff donde pueden ver la cantidad de usuarios 
 o miembros del staff que se encuentran ocultos en la modalidad.
 
 ⠀
 
-**VOTE** (Require Votifier o NuVotifier)
+### **VOTE** (Require Votifier o NuVotifier)
 > Encargado de otorgar los premios cada vez que un usuario vota en alguna de las páginas asociadas y al mismo tiempo del vote party donde selecciona a un usuario aleatorio cada x cantidad de votos para dar un premio especial.
 
 ⠀
 
-**WHITELIST**
+### **WHITELIST**
 > Este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
 
 
@@ -87,7 +87,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 
 ⠀
 
-**`/kriptoncore`**
+## **`/kriptoncore`**
 > Este es el comando principal del plugin, los argumentos son los siguientes:
 
 * **`dev`** Ver descripción y creador del plugin.
