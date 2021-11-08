@@ -2,6 +2,8 @@
 
 Partiendo con el plugin principal, este corre en todas las modalidades y cuenta con distintos módulos que se encargan de algunas de las funciones más importantes y generales del servidor.
 
+***
+
 ### Módulos actuales
 
 * **PATCH:** son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
@@ -31,3 +33,7 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 * **VOTE:** encargado de otorgar los premios cada vez que un usuario vota en alguna de las páginas asociadas y al mismo tiempo del vote party donde selecciona a un usuario aleatorio cada x cantidad de votos para dar un premio especial.
 
 * **WHITELIST:** este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
+
+***
+
+### Comandos actuales
