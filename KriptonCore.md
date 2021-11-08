@@ -116,3 +116,21 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`slots <cantidad>`**
   * **Descripción:** Modificar los slots del servidor.
   * **Permiso:** `kriptoncore.core.slots`
+
+⠀
+
+## **`/anvil`**
+> Este es el comando principal del plugin, los argumentos son los siguientes:
+> **NOTA:** Requiere que el módulo `ANVIL` se encuentre habilitado.
+
+### * **`list`**
+  * **Descripción:** Ver todos los yunques infinitos.
+  * **Permiso:** `kriptoncore.anvil.list`
+
+### * **`create`**
+  * **Descripción:** Crear un yunque infinito en el bloque que miras.
+  * **Permiso:** `kriptoncore.anvil.create`
+
+### * **`remove`**
+  * **Descripción:** Remover el yunque infinito del bloque que miras.
+  * **Permiso:** `kriptoncore.anvil.remove`
