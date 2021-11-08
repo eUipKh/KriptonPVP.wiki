@@ -261,3 +261,45 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`broadcast [-s]`**
   * **Descripción:** Mostrar el próximo reinicio a todo el servidor.
   * **Permiso:** `kriptoncore.restart.broadcast`
+
+⠀
+
+## **`/ride`** — Permiso: `kriptoncore.ride`
+> Comando para montar a un usuario, los argumentos son los siguientes:
+
+### * **`<usuario> [-s]`**
+  * **Descripción:** Montar a un usuario.
+  * **Permiso:** `kriptoncore.ride`
+
+⠀
+
+## **`/vote`** — Permiso: `kriptoncore.vote`
+> Comando para configurar los votos, los argumentos son los siguientes:
+
+### * **_`Sin argumento`_**
+  * **Descripción:** Ver información de los votos.
+  * **Permiso:** `kriptoncore.vote`
+
+### * **`party`**
+  * **Descripción:** Ver el estado del vote party.
+  * **Permiso:** `kriptoncore.vote`
+
+### * **`fake [usuario]`**
+  * **Descripción:** Crear un voto falso.
+  * **Permiso:** `kriptoncore.vote.fake`
+
+### * **`set <cantidad>`**
+  * **Descripción:** Cambiar los votos a cierta cantidad.
+  * **Permiso:** `kriptoncore.vote.set`
+
+### * **`show <usuario> [-s]`**
+  * **Descripción:** Mostrar información de los votos a un usuario específico.
+  * **Permiso:** `kriptoncore.restart.others`
+
+### * **`winners`**
+  * **Descripción:** Ver los últimos ganadores del vote party.
+  * **Permiso:** `kriptoncore.vote.winners`
+
+### * **`broadcast [-s]`**
+  * **Descripción:** Mostrar información de los votos a todo el servidor.
+  * **Permiso:** `kriptoncore.vote.broadcast`
