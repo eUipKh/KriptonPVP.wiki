@@ -14,7 +14,7 @@ Partiendo con el plugin principal, este corre en todas las modalidades y cuenta 
   * **blocker:** bloquear comandos y sintaxis (/essestials:x) de manera efectiva ya que solo se agrega un comando para bloquear todas sus variables.
   * **tabcomplete:** encargado del autocompletado de comandos que se muestran a los usuarios, al igual que con el blocker solo es necesario agregar un comando y todas sus variantes son agregadas automaticamente.
 
-* **EMOJI:**
+* **EMOJI:** función cosmética que permite a ciertos usuarios poder seleccionar un emoji, este puede ser utilizado en cualquier parte del plugin usando una placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza en el tabulador.
 
 * **HUB:**
 
