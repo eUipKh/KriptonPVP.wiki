@@ -1,1 +1,1 @@
-**Inicio**
+[**Inicio**](https://github.com/eUipKh/KriptonPVP/wiki)
