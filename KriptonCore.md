@@ -5,9 +5,13 @@ Este es el plugin principal del servidor, se encuentra en todas las modalidades 
 ## Módulos
 El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
 
+⠀
+
 **¿Cómo activar o desactivar un módulo completamente?**
 
-Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a _true _para activar o _false_ para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
+Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar el `enabled:` a _true_ para activar o _false_ para desactivar el módulo y finalmente utilizar el comando `/kriptoncore reload`.
+
+⠀
 
 **Ahora una breve descripción de las funciones de cada uno de los módulos:**
 
