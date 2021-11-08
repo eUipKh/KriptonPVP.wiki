@@ -4,7 +4,7 @@ Partiendo con el plugin principal, este corre en todas las modalidades y cuenta 
 
 ***
 
-### Módulos actuales
+## Módulos actuales
 
 **PATCH:** son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
 
