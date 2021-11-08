@@ -12,12 +12,16 @@
 * [**KriptonChest**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChest)
 * [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour)
 
+⠀
+
 **Modificados**
 
 * Duels
 * Jackpot
 * MobHeads
 * PreciousStones
+
+⠀
 
 **Parches**
 
