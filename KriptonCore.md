@@ -1,9 +1,9 @@
-## Información
+# Información
 Este es el plugin principal del servidor, se encuentra en todas las modalidades y se encarga de funciones que aplican a todas las modalidades.
 
 ***
 
-## Módulos
+# Módulos
 El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
 
 ⠀
@@ -82,7 +82,7 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 
 ⠀
 
-## Comandos
+# Comandos
 Una descripción de todos los comandos disponibles en el plugin.
 
 ⠀
