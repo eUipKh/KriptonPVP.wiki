@@ -336,7 +336,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 ⠀
 
 ## **`/forcewarp`** — Permiso: `essentials.warp.others`
-> Comando para teletransportar sin cooldown a un usuario a un warp, se acopla a Essentials por lo que todo lo relacionado con los lugares se debe hacer utilizado los comandos de Essentials, los argumentos son los siguientes:
+> Comando para teletransportar sin cooldown a un usuario a un warp, se acopla a Essentials por lo que todo lo relacionado con los warps y mensajes se debe hacer utilizado los comandos de Essentials, los argumentos son los siguientes:
 
 ### * **`<usuario> <warp>`**
   * **Descripción:** Teletransportar a un usuario a un warp específico.
