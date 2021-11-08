@@ -173,11 +173,12 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/hub`** — Permiso: `kriptoncore.hub`
 > **NOTA:** Requiere que el módulo `HUB` se encuentre habilitado.
 
-> Comando para ir al lobby, los argumentos son los siguientes:
+> Comando para teletransportar al lobby, los argumentos son los siguientes:
 
-### * **_`Sin cooldown`_**
-  * **Descripción:** Teletransporte sin cooldown.
-  * **Permiso:** `kriptoncore.hub.bypass`
+### * **_`Sin argumento`_**
+  * **Descripción:** Ir al lobby configurado.
+  * **Permiso:** `kriptoncore.hub`
+  * **Permiso sin cooldown:** `kriptoncore.hub.bypass`
 
 ### * **`<usuario> [-s]`**
   * **Descripción:** Mandar a otro usuario al lobby.
@@ -205,3 +206,58 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`update <id> <nueva data>`**
   * **Descripción:** Actualizar el dato de un meta. 
   * **Permiso:** `kriptoncore.meta.update`
+
+⠀
+
+## **`/phantom`** — Permiso: `kriptoncore.phantom`
+> **NOTA:** Requiere que el módulo `PHANTOM` se encuentre habilitado.
+
+> Comando para activar o desactivar modo sin fantasmas, los argumentos son los siguientes:
+
+### * **_`Sin argumento`_**
+  * **Descripción:** Activar o desactivar modo sin fantasmas.
+  * **Permiso:** `kriptoncore.phantom`
+
+### * **`<usuario> [-s]`**
+  * **Descripción:** Cambiar el modo a un usuario.
+  * **Permiso:** `kriptoncore.phantom.others`
+
+⠀
+
+## **`/ping`** — Permiso: `kriptoncore.ping`
+> Comando para ver la latencia del servidor, los argumentos son los siguientes:
+
+### * **_`Sin argumento`_**
+  * **Descripción:** Ver la latencia con el servidor.
+  * **Permiso:** `kriptoncore.ping`
+
+### * **`<usuario>`**
+  * **Descripción:** Ver la latencia de un usuario específico.
+  * **Permiso:** `kriptoncore.ping.others`
+
+### * **`-everyone`**
+  * **Descripción:** Ver la latencia de todos los usuarios conectados.
+  * **Permiso:** `kriptoncore.ping.everyone`
+
+⠀
+
+## **`/restart`** — Permiso: `kriptoncore.restart`
+> **NOTA:** Requiere que el módulo `RESTART` se encuentre habilitado.
+
+> Comando para ver configurar el reinicio, los argumentos son los siguientes:
+
+### * **_`Sin argumento`_**
+  * **Descripción:** Ver información del próximo reinicio.
+  * **Permiso:** `kriptoncore.restart`
+
+### * **`set <7h, 30m, etc>`**
+  * **Descripción:** Cambiar el próximo reinicio.
+  * **Permiso:** `kriptoncore.restart.set`
+
+### * **`show <usuario> [-s]`**
+  * **Descripción:** Mostrar el próximo reinicio a un usuario específico.
+  * **Permiso:** `kriptoncore.restart.others`
+
+### * **`broadcast [-s]`**
+  * **Descripción:** Mostrar el próximo reinicio a todo el servidor.
+  * **Permiso:** `kriptoncore.restart.broadcast`
