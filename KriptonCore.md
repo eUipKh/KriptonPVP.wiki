@@ -30,7 +30,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 
 **COMMAND**
 > Este módulo cumple dos funciones importantes relacionadas con comandos en el servidor, estas son:
-> * `blocker:` bloquear comandos y sintaxis (`/essestials:x`) de manera efectiva ya que, solo se agrega un comando para bloquear todas sus variables.
+> * `blocker:` bloquear comandos y sintaxis (`/essestials:`) de manera efectiva ya que, solo se agrega un comando para bloquear todas sus variables.
 > * `tabcomplete:` encargado del autocompletado de comandos que se muestran a los usuarios, al igual que con el blocker solo es necesario agregar un comando y todas sus variantes son agregadas automáticamente.
 
 ⠀
