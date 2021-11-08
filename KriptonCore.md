@@ -1,7 +1,11 @@
 # Información
 Este es el plugin principal del servidor, se encuentra en todas las modalidades y se encarga de funciones que aplican a todas las modalidades.
 
+⠀
+
 ***
+
+⠀
 
 # Módulos
 El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
@@ -74,7 +78,6 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 
 ### **WHITELIST**
 > Este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
-
 
 ⠀
 
