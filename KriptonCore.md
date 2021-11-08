@@ -55,6 +55,10 @@ o miembros del staff que se encuentran ocultos en la modalidad.
 11. **WHITELIST**
 > Este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
 
+⠀
+
 ***
+
+⠀
 
 ## Comandos
