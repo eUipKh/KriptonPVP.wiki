@@ -167,3 +167,41 @@ Una descripción de todos los comandos disponibles en el plugin.
   * **Permiso bypass blacklist:** `kriptoncore.emoji.blacklist`
   * **Permiso más caracteres:** `kriptoncore.emoji.longer`
   * **Permiso caracteres sin límites:** `kriptoncore.emoji.bypass`
+
+⠀
+
+## **`/hub`** — Permiso: `kriptoncore.hub`
+> **NOTA:** Requiere que el módulo `HUB` se encuentre habilitado.
+
+> Comando para ir al lobby, los argumentos son los siguientes:
+
+### * **_`Sin cooldown`_**
+  * **Descripción:** Teletransporte sin cooldown.
+  * **Permiso:** `kriptoncore.hub.bypass`
+
+### * **`<usuario> [-s]`**
+  * **Descripción:** Mandar a otro usuario al lobby.
+  * **Permiso:** `kriptoncore.hub.others`
+
+⠀
+
+## **`/meta`** — Permiso: `kriptoncore.meta`
+> **NOTA:** Requiere que el módulo `META` se encuentre habilitado.
+
+> Comando para configurar metas, los argumentos son los siguientes:
+
+### * **`list`**
+  * **Descripción:** Ver todos los metas creados.
+  * **Permiso:** `kriptoncore.meta.list`
+
+### * **`create <id> <data>`**
+  * **Descripción:** Crear un meta con un dato específico. 
+  * **Permiso:** `kriptoncore.meta.create`
+
+### * **`remove <id>`**
+  * **Descripción:** Remover un meta. 
+  * **Permiso:** `kriptoncore.meta.remove`
+
+### * **`update <id> <nueva data>`**
+  * **Descripción:** Actualizar el dato de un meta. 
+  * **Permiso:** `kriptoncore.meta.update`
