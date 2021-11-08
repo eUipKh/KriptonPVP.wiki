@@ -93,20 +93,26 @@ Una descripción de todos los comandos disponibles en el plugin.
 ## **`/kriptoncore`**
 > Este es el comando principal del plugin, los argumentos son los siguientes:
 
-* **`dev`** Ver descripción y creador del plugin.
+### * **`dev`**
+  * **Descripción:** Ver descripción y creador del plugin.
   * **Permiso:** _`No tiene permiso requerido.`_
 
-* **`help`** Ver página descriptiva de comandos.
+### * **`help`**
+  * **Descripción:** Ver página descriptiva de comandos.
   * **Permiso:** `kriptoncore.core`
 
-* **`reload`** Recargar las configuraciones y módulos del plugin.
+### * **`reload`**
+  * **Descripción:** Recargar las configuraciones y módulos del plugin.
   * **Permiso:** `kriptoncore.core.reload`
 
-* **`uptime`** Ver el tiempo encendido que tiene el servidor.
+### * **`uptime`**
+  * **Descripción:** Ver el tiempo encendido que tiene el servidor.
   * **Permiso:** `kriptoncore.core.uptime`
 
-* **`info <usuario>`** Ver UUID y fecha de ingreso del usuario.
+### * **`info <usuario>`**
+  * **Descripción:** Ver UUID y fecha de ingreso del usuario.
   * **Permiso:** `kriptoncore.core.info`
 
-* **`slots <cantidad>`** Modificar los slots del servidor.
+### * **`slots <cantidad>`**
+  * **Descripción:** Modificar los slots del servidor.
   * **Permiso:** `kriptoncore.core.slots`
