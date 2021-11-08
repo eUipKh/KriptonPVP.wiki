@@ -274,6 +274,8 @@ Una descripción de todos los comandos disponibles en el plugin.
 ⠀
 
 ## **`/vote`** — Permiso: `kriptoncore.vote`
+> **NOTA:** Requiere que el módulo `VOTE` se encuentre habilitado.
+
 > Comando para configurar los votos, los argumentos son los siguientes:
 
 ### * **_`Sin argumento`_**
@@ -303,3 +305,30 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`broadcast [-s]`**
   * **Descripción:** Mostrar información de los votos a todo el servidor.
   * **Permiso:** `kriptoncore.vote.broadcast`
+
+⠀
+
+## **`/vote`** — Permiso: `kriptoncore.whitelist `
+> **NOTA:** Requiere que el módulo `VOTE` se encuentre habilitado.
+
+> Comando para configurar la whitelist votos, los argumentos son los siguientes:
+
+### * **`on`**
+  * **Descripción:** Activar la whitelist.
+  * **Permiso:** `kriptoncore.whitelist.on`
+
+### * **`off`**
+  * **Descripción:** Desactivar la whitelist.
+  * **Permiso:** `kriptoncore.whitelist.off`
+
+### * **`list`**
+  * **Descripción:** Ver a los usuarios agregados a la whitelist.
+  * **Permiso:** `kriptoncore.whitelist.list`
+
+### * **`add <usuario>`**
+  * **Descripción:** Agregar a un usuario a la whitelist.
+  * **Permiso:** `kriptoncore.whitelist.add`
+
+### * **`remove <usuario>`**
+  * **Descripción:** Remover a un usuario de la whitelist.
+  * **Permiso:** `kriptoncore.whitelist.remove`
