@@ -90,7 +90,7 @@ Una descripción de todos los comandos disponibles en el plugin.
 
 ⠀
 
-## **`/kriptoncore`**
+## **`/kriptoncore`** — Permiso: `kriptoncore.core`
 > Este es el comando principal del plugin, los argumentos son los siguientes:
 
 ### * **`dev`**
@@ -119,9 +119,10 @@ Una descripción de todos los comandos disponibles en el plugin.
 
 ⠀
 
-## **`/anvil`**
-> Este es el comando principal del plugin, los argumentos son los siguientes:
+## **`/anvil`** — Permiso: `kriptoncore.anvil`
 > **NOTA:** Requiere que el módulo `ANVIL` se encuentre habilitado.
+
+> Comando de los yunques infinitos, los argumentos son los siguientes:
 
 ### * **`list`**
   * **Descripción:** Ver todos los yunques infinitos.
@@ -134,3 +135,35 @@ Una descripción de todos los comandos disponibles en el plugin.
 ### * **`remove`**
   * **Descripción:** Remover el yunque infinito del bloque que miras.
   * **Permiso:** `kriptoncore.anvil.remove`
+
+⠀
+
+## **`/emoji`** — Permiso: `kriptoncore.emoji`
+> **NOTA:** Requiere que el módulo `EMOJI` se encuentre habilitado.
+
+> Comando para los emojis de usuarios, los argumentos son los siguientes:
+
+### * **`-remove [usuario]`**
+  * **Descripción:** Remover tu propio emoji o el de otro usuario.
+  * **Permiso:** `kriptoncore.emoji`
+  * **Permiso para otro usuario:** `kriptoncore.emoji.remove`
+
+### * **`-display [usuario]`**
+  * **Descripción:** Ver tu emoji actual o el de otro usuario.
+  * **Permiso:** `kriptoncore.emoji`
+  * **Permiso para otro usuario:** `kriptoncore.emoji.display`
+
+### * **`-other <usuario> <emoji>`**
+  * **Descripción:** Cambiar el emoji de otro usuario.
+  * **Permiso:** `kriptoncore.emoji.others`
+
+### * **`<emoji>`**
+  * **Descripción:** Cambiar tu propio emoji.
+  * **Permiso:** `kriptoncore.emoji`
+  * **Permiso colores:** `kriptoncore.emoji.color`
+  * **Permiso hexadecimal:** `kriptoncore.emoji.hex`
+  * **Permiso formatos:** `kriptoncore.emoji.format`
+  * **Permiso magic:** `kriptoncore.emoji.magic`
+  * **Permiso bypass blacklist:** `kriptoncore.emoji.blacklist`
+  * **Permiso más caracteres:** `kriptoncore.emoji.longer`
+  * **Permiso caracteres sin límites:** `kriptoncore.emoji.bypass`
