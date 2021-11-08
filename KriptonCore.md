@@ -21,15 +21,15 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ## **Ahora una breve descripción de las funciones de cada uno de los módulos:**
 
 ### **PATCH**
-> Son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
-> * `vanish-world-change:` checkear si el usuario debería mantener el vanish al cambiar de mundo.
+> Estos son una serie de parches que se aplican en más de una modalidad, por esto son parte del core y no un plugin separado como sucede con otros parches.
+> * `vanish-world-change:` recalcular permisos del vanish de un usuario al cambiar de mundo.
 > * `end-gateway-suffocation:` teletransportar al usuario al bloque más alto cuando este usa un endgateway.
-> * `chest-shop-confirmation:` agregar una confirmación al utilizar un ChestShop para evitar estafas molestas. (Require ChestShop)
+> * `chest-shop-confirmation:` agregar una confirmación al utilizar un ChestShop para evitar estafas molestas. (Require ChestShop activado)
 
 ⠀
 
 ### **ANVIL**
-> Permite crear yunques de uso infinito, utilizado en zonas VIP con el fin de no tener que preocuparse de reponer yunques cada vez que se rompan.
+> Este módulo permite crear yunques de uso infinito, actualmente es utilizado en zonas VIP con el fin de no tener que preocuparse de reponer yunques cada vez que se rompen.
 
 ⠀
 
@@ -41,37 +41,36 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **EMOJI**
-> Función cosmética que permite a ciertos usuarios poder seleccionar un emoji, este puede ser utilizado en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza en el tabulador.
+> Este modulo es una función cosmética que permite a ciertos usuarios poder seleccionar un emoji, este puede ser utilizado en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin `PlaceholderAPI`, actualmente se utiliza en el tabulador.
 
 ⠀
 
 ### **HUB**
-> Permite a los usuarios teletransportarse al lobby utilizando un comando, este comando puede tener o no un tiempo de calentamiento.
+> Este módulo permite a los usuarios teletransportarse al lobby utilizando un comando, este comando puede tener o no un tiempo de espera.
 
 ⠀
 
 ### **META**
-> Este modulo permite crear variables globales que luego pueden ser usados en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin PlaceholderAPI, actualmente se utiliza para información mostrada en hologramas, scoreboard, etc. con el fin de actualizar la información rápidamente sin la necesidad de tener acceso al archivo de configuración.
+> Este modulo permite crear variables globales que luego pueden ser usados en cualquier parte del plugin usando un placeholder y también en otros plugins usando el plugin `PlaceholderAPI`, actualmente se utiliza para información mostrada en hologramas, scoreboard, etc. con el fin de actualizar la información rápidamente sin la necesidad de tener acceso al archivo de configuración.
 
 ⠀
 
 ### **PHANTOM**
-> Permite ciertos usuarios entrar a un modo libre de fantasmas, de esta forma los usuarios no necesitan estar durmiendo cada 3 días para librarse de esto.
+> Este módulo permite ciertos usuarios entrar a un modo libre de fantasmas, de esta forma los usuarios no necesitan estar durmiendo cada 3 días para librarse de esta función del juego.
 
 ⠀
 
 ### **RESTART**
-> Encargado de los reinicios automáticos de la modalidad, también cuenta con la función de poder desactivar plugins antes de mandar a los usuarios al lobby para así evitar problemas con algunos plugins como el combat log y otros.
+> Este módulo es el encargado de los reinicios automáticos de las modalidades, también cuenta con la función de poder desactivar plugins antes de mandar a los usuarios al lobby para así evitar problemas con algunos plugins como el combat log y otros.
 
 ⠀
 
 ### **TABLIST**
-> Se encarga del tabulador de la modalidad, también cuenta con una función para miembros del staff donde pueden ver la cantidad de usuarios 
-o miembros del staff que se encuentran ocultos en la modalidad.
+> Este módulo se encarga del tabulador de las modalidades, también cuenta con una función para miembros del staff donde pueden ver la cantidad de usuarios o miembros del staff que se encuentran ocultos en la modalidad.
 
 ⠀
 
-### **VOTE** (Require Votifier o NuVotifier)
+### **VOTE** (Require Votifier o NuVotifier activado)
 > Encargado de otorgar los premios cada vez que un usuario vota en alguna de las páginas asociadas y al mismo tiempo del vote party donde selecciona a un usuario aleatorio cada x cantidad de votos para dar un premio especial.
 
 ⠀
