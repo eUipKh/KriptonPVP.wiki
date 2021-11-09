@@ -4,7 +4,6 @@
 * [**KriptonLogin**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonLogin)
 * [**KriptonHub**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonHub)
 * [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore)
-  * [Información](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore#informaci%C3%B3n)
   * [Módulos](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore#m%C3%B3dulos)
   * [Comandos](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore#comandos)
 * [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats)
