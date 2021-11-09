@@ -100,7 +100,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`-remove [usuario]`**
   * **Descripción:** Remover tu propio color o el de otro usuario.
-  * **Permiso:** `kriptonchats.nycolor`
+  * **Permiso:** `kriptonchats.mycolor`
   * **Permiso para otro usuario:** `kriptonchats.mycolor.remove`
 
 * ### **`-display [usuario]`**
@@ -117,3 +117,39 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Permiso:** `kriptonchats.mycolor`
   * **Permiso colores:** `kriptonchats.mycolor.color`
   * **Permiso hexadecimal:** `kriptonchats.mycolor.hex`
+
+⠀
+
+## **`/townchat`** — Permiso: `kriptonchats.towny.town`
+> **NOTA:** Requiere que el módulo `COLOR` se encuentre habilitado.
+> Comando de mensajes, los argumentos son los siguientes:
+
+* ### **_`*Sin argumentos*`_**
+  * **Descripción:** Activar o desactivar el chat por defecto a la ciudad.
+  * **Permiso:** `kriptonchats.towny.town`
+
+* ### **`<mensaje>`**
+  * **Descripción:** Enviar un mensaje a la ciudad.
+  * **Permiso:** `kriptonchats.towny.town`
+
+* ### **`-broadcast <ciudad> <mensaje>`**
+  * **Descripción:** Enviar un mensaje a la ciudadsin ser miembro.
+  * **Permiso:** `kriptonchats.towny.town`
+
+⠀
+
+## **`/nationchat`** — Permiso: `kriptonchats.towny.nation`
+> **NOTA:** Requiere que el módulo `COLOR` se encuentre habilitado.
+> Comando de mensajes, los argumentos son los siguientes:
+
+* ### **_`*Sin argumentos*`_**
+  * **Descripción:** Activar o desactivar el chat por defecto a la nación.
+  * **Permiso:** `kriptonchats.towny.nation`
+
+* ### **`<mensaje>`**
+  * **Descripción:** Enviar un mensaje a la nación.
+  * **Permiso:** `kriptonchats.towny.nation`
+
+* ### **`-broadcast <ciudad> <mensaje>`**
+  * **Descripción:** Enviar un mensaje a la nación sin ser miembro.
+  * **Permiso:** `kriptonchats.towny.nation`
