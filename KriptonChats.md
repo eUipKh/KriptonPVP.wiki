@@ -27,7 +27,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **CHAT**
-> Este módulo se encarga de darle formato al chat y también se puede habilitar la función del chat dividido por mundos.
+> Este módulo se encarga de darle formato al chat y también se puede habilitar la función del chat dividido por mundos. Si el chat se encuentra dividido por mundos se puede asignar el permiso `kriptonchats.chat.spy` a los staff para ver el chat del mundo sin estar en el.
 
 ⠀
 
@@ -42,7 +42,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **TOWNY** (Require Towny activado)
-> Este módulo se encarga de crear dos comandos, el comando `/townchat` que permite chatear con los miembros de la ciudad y el comando `/nationchat` que permite chatear con los miembros de la nación. Este módulo cuenta con un archivo separado del `config.yml` llamado `towny.yml` y solo se crea si Towny se encuentra activado.
+> Este módulo se encarga de crear dos comandos, el comando `/townchat` que permite chatear con los miembros de la ciudad y el comando `/nationchat` que permite chatear con los miembros de la nación. Este módulo cuenta con un archivo separado del `config.yml` llamado `towny.yml` y solo se crea si Towny se encuentra activado. Se puede asignar el permiso `kriptonchats.towny.spy` a los staff para ver el chat de ciudades o naciones sin ser parte de ella.
 
 ⠀
 
@@ -134,7 +134,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`-broadcast <ciudad> <mensaje>`**
   * **Descripción:** Enviar un mensaje a la ciudadsin ser miembro.
-  * **Permiso:** `kriptonchats.towny.town`
+  * **Permiso:** `kriptonchats.towny.broadcast`
 
 ⠀
 
@@ -152,4 +152,4 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`-broadcast <ciudad> <mensaje>`**
   * **Descripción:** Enviar un mensaje a la nación sin ser miembro.
-  * **Permiso:** `kriptonchats.towny.nation`
+  * **Permiso:** `kriptonchats.towny.broadcast`
