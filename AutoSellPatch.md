@@ -15,5 +15,5 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 > Este es el comando principal del plugin, los argumentos son los siguientes:
 
 ### * **`<usuario> [true]`**
-  * **Descripción:** Revisar autosell de usuario, usar **_true_** al final para recalcular.
+  * **Descripción:** Revisar si el usuario tiene autosell activado, usar **_true_** al final para recalcular.
   * **Permiso:** `autosellpatch.use`
