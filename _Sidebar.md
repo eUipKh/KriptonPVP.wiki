@@ -6,7 +6,7 @@
 * [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore) (Listo)
 * [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats)
 * [**KriptonChest**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChest)
-* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour)
+* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) (Listo)
 
 **Modificados** (Incompleto)
 * [Duels](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
