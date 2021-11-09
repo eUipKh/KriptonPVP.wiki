@@ -138,7 +138,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 > Comando de los emojis, los argumentos son los siguientes:
 
-* ### **`-remove [usuario]`**
+* ### **`-remove [usuario] [-s]`**
   * **Descripción:** Remover tu propio emoji o el de otro usuario.
   * **Permiso:** `kriptoncore.emoji`
   * **Permiso para otro usuario:** `kriptoncore.emoji.remove`
@@ -148,7 +148,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Permiso:** `kriptoncore.emoji`
   * **Permiso para otro usuario:** `kriptoncore.emoji.display`
 
-* ### **`-other <usuario> <emoji>`**
+* ### **`-other <usuario> <emoji> [-s]`**
   * **Descripción:** Cambiar el emoji de un usuario.
   * **Permiso:** `kriptoncore.emoji.others`
 
