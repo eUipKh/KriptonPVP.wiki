@@ -71,7 +71,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Permiso:** `kriptonchats.core.reload`
 
 * ### **`toggle <local,l,towny, t>`**
-  * **Descripción:** Desactivar el espía de chat de la modalidad.
+  * **Descripción:** Activar o desactivar el espía de chat local y/o towny.
   * **Permiso:** `kriptonchats.core.toggle`
 
 ⠀
