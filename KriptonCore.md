@@ -3,10 +3,6 @@ Este es el plugin principal del servidor, se encuentra en todas las modalidades 
 
 ⠀
 
-***
-
-⠀
-
 # Módulos
 El plugin se encuentra dividido en módulos que pueden ser desactivados o activados completa o parcialmente, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
 
@@ -77,10 +73,6 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 
 ### **WHITELIST**
 > Este modulo fue creado para solucionar problemas con el sistema vanilla de whitelist que esta creado para funcionar con el servidor en online-mode generando problemas cuando esto no se cumple.
-
-⠀
-
-***
 
 ⠀
 
