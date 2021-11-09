@@ -108,8 +108,8 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 ⠀
 
-## **`/kriptonreward`** — Permiso: `kriptonparkour.reward`
-> Este es el comando principal del plugin, los argumentos son los siguientes:
+## **`/parkourreward`** — Permiso: `kriptonparkour.reward`
+> Este es el comando de los rewards, los argumentos son los siguientes:
 
 ### * **`help`**
   * **Descripción:** Ver página descriptiva de comandos.
@@ -151,3 +151,42 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Descripción:** Asignar el comando que será ejecutado al conseguir este reward.
   * **Nota:** La variable {PLAYER} se reemplaza por el nombre del usuario.
   * **Permiso:** `kriptonparkour.reward.setcommand`
+
+⠀
+
+## **`/parkourstats`** — Permiso: `kriptonparkour.stats`
+> Este es el comando de las estadísticas, los argumentos son los siguientes:
+
+### * **`-other <usuario> <parkour>`**
+  * **Descripción:** Ver las estadísticas de un usuario.
+  * **Permiso:** `kriptonparkour.stats.others`
+
+### * **`-delete <usuario> <parkour>`**
+  * **Descripción:** Borrar las estadísticas de un usuario.
+  * **Permiso:** `kriptonparkour.stats.delete`
+
+### * **`<parkour>`**
+  * **Descripción:** Ver tus estadísticas en el parkour.
+  * **Permiso:** `kriptonparkour.stats.self`
+
+⠀
+
+## **`/parkourtop`** — Permiso: `kriptonparkour.top`
+> Este es el comando de los tops, los argumentos son los siguientes:
+
+### * **`<parkour> [página]`**
+  * **Descripción:** Ver el top 100 del parkour ingresado.
+  * **Permiso:** `kriptonparkour.top`
+
+⠀
+
+## **`/parkourleave`** — Permiso: `kriptonparkour.leave`
+> Este es el comando de los tops, los argumentos son los siguientes:
+
+### * **_`*Sin argumentos*`_**
+  * **Descripción:** Abandonar el parkour que estas jugando.
+  * **Permiso:** `kriptonparkour.leave`
+
+### * **`<usuario> [-s]`**
+  * **Descripción:** Forzar a un usuario a abandonar el parkour.
+  * **Permiso:** `kriptonparkour.leave.others`
