@@ -1,1 +1,1 @@
-Pronto
+Este parche fue creado para agregar nuevas funciones al plugin PreciousStones, como actualmente el plugin PreciousStones esta siendo mantenido por mi (wip) este parche será combinado con PreciousStones para mejorar el rendimiento.
