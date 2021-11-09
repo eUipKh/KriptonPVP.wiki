@@ -22,7 +22,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **BROADCAST**
-> Este módulo se encarga de los mensajes automáticos que se mandan al chat del servidor, estos pueden ser especiales para cada mundo y también mensajes globales.
+> Este módulo se encarga de los mensajes automáticos que se mandan al chat del servidor, estos pueden ser especiales para cada mundo y también mensajes globales. Todos los comandos creados cuentan con los argumentos `/<comando> show <usuario> [-s]` y `/<comando> broadcast [-s]`
 
 ⠀
 
@@ -117,6 +117,24 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Permiso:** `kriptonchats.mycolor`
   * **Permiso colores:** `kriptonchats.mycolor.color`
   * **Permiso hexadecimal:** `kriptonchats.mycolor.hex`
+
+⠀
+
+## **`/<comando custom>`** — Permiso: `kriptonchats.commands`
+> **NOTA:** Requiere que el módulo `COMMANDS` se encuentre habilitado.
+> Comandos custom creados, los argumentos son los siguientes:
+
+* ### **_`*Sin argumentos*`_**
+  * **Descripción:** Ver la página inicial del comando custom.
+  * **Permiso:** `kriptonchats.commands`
+
+* ### **`show <usuario> [página] [-s]`**
+  * **Descripción:** Mostrar a un usuario el comando custom.
+  * **Permiso:** `kriptonchats.commands.others`
+
+* ### **`broadcast [página] [-s]`**
+  * **Descripción:** Mostrar a todos los usuario els comando custom.
+  * **Permiso:** `kriptonchats.commands.broadcast`
 
 ⠀
 
