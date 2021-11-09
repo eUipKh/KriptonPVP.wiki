@@ -1,5 +1,5 @@
 # Información
-Este es el plugin que permite crear múltiples parkours en todas las modalidades, la primera versión de este plugin fue creada por IceYoukai y modificado por mi para adaptarlo a nuestro modo, agregar más funciones y reducir el impacto al servidor.
+Este es el plugin que permite crear múltiples parkours en todas las modalidades, la primera versión de este plugin fue creada por IceYoukai y modificado por mi para adaptarlo a nuestro modo de trabajo, agregar más funciones y reducir el impacto al servidor.
 
 El plugin requiere de una conexión a base de datos MySQL para funcionar, toda la información se encuentra disponible en el archivo de configuración.
 
