@@ -1,1 +1,2 @@
-Pronto
+# Información
+Este parche fue creado para que cada vez que se cree una ciudad el precio para comprar un plot sea automáticamente seteado `$100.000` de esta forma evitar los robos a parcelas si un usuario es expulsado por error.
