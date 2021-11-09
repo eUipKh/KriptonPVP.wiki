@@ -3,10 +3,10 @@
 **Propios**
 * [**KriptonLogin**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonLogin)
 * [**KriptonHub**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonHub)
-* [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore) (Listo)
-* [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats)
+* [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore) **(Listo)**
+* [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats) **(Listo)**
 * [**KriptonChest**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChest)
-* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) (Listo)
+* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) **(Listo)**
 * [**KriptonKills**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonKills)
 * [**KriptonCreativo**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCreativo)
 
@@ -17,7 +17,7 @@
 * [PreciousStones](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
 
 **Parches**
-* [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) (Listo)
+* [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) **(Listo)**
 * [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch) (Listo)
-* [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch) (Listo)
+* [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch) **(Listo)**
 * [**KriptonPS**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonPS)
