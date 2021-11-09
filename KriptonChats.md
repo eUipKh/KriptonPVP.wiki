@@ -22,7 +22,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **BROADCAST**
-> Este módulo se encarga de los mensajes automáticos que se mandan al chat del servidor, estos pueden ser especiales para cada mundo y también mensajes globales. Todos los comandos creados cuentan con los argumentos `/<comando> show <usuario> [-s]` y `/<comando> broadcast [-s]`
+> Este módulo se encarga de los mensajes automáticos que se mandan al chat del servidor, estos pueden ser especiales para cada mundo y también mensajes globales.
 
 ⠀
 
