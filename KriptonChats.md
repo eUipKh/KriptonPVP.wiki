@@ -81,7 +81,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`[-s] <mensaje>`**
   * **Descripción:** Enviar un mensaje a todos los jugadores.
-  * **Permiso:** `kriptoncore.announce`
+  * **Permiso:** `kriptonchats.announce`
 
 ⠀
 
@@ -90,7 +90,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`<usuario> [-s] <mensaje>`**
   * **Descripción:** Enviar un mensaje a un jugador.
-  * **Permiso:** `kriptoncore.message`
+  * **Permiso:** `kriptonchats.message`
 
 ⠀
 
