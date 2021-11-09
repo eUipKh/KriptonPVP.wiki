@@ -70,8 +70,8 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Descripción:** Recargar las configuraciones y módulos del plugin.
   * **Permiso:** `kriptonchats.core.reload`
 
-* ### **`toggle`**
-  * **Descripción:** Desactivar el chat de la modalidad.
+* ### **`toggle <local,l,towny, t>`**
+  * **Descripción:** Desactivar el espía de chat de la modalidad.
   * **Permiso:** `kriptonchats.core.toggle`
 
 ⠀
@@ -100,10 +100,20 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`-remove [usuario]`**
   * **Descripción:** Remover tu propio color o el de otro usuario.
-  * **Permiso:** `kriptonchats.emoji`
-  * **Permiso para otro usuario:** `kriptonchats.emoji.remove`
+  * **Permiso:** `kriptonchats.nycolor`
+  * **Permiso para otro usuario:** `kriptonchats.mycolor.remove`
 
 * ### **`-display [usuario]`**
   * **Descripción:** Ver tu color actual o el de otro usuario.
-  * **Permiso:** `kriptonchats.emoji`
-  * **Permiso para otro usuario:** `kriptonchats.emoji.display`
+  * **Permiso:** `kriptonchats.mycolor`
+  * **Permiso para otro usuario:** `kriptonchats.mycolor.display`
+
+* ### **`-other <usuario> <color>`**
+  * **Descripción:** Cambiar el color de un usuario.
+  * **Permiso:** `kriptonchats.mycolor.others`
+
+* ### **`<color>`**
+  * **Descripción:** Cambiar tu propio color.
+  * **Permiso:** `kriptonchats.mycolor`
+  * **Permiso colores:** `kriptonchats.mycolor.color`
+  * **Permiso hexadecimal:** `kriptonchats.mycolor.hex`
