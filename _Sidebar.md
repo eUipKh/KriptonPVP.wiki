@@ -11,10 +11,10 @@
 * [**KriptonCreativo**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCreativo)
 
 **Modificados**
-* [Duels](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
-* [Jackpot](https://github.com/eUipKh/KriptonPVP/wiki/Jackpot)
-* [MobHeads](https://github.com/eUipKh/KriptonPVP/wiki/MobHeads)
-* [PreciousStones](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
+* [**Duels**](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
+* [**Jackpot**](https://github.com/eUipKh/KriptonPVP/wiki/Jackpot)
+* [**MobHeads**](https://github.com/eUipKh/KriptonPVP/wiki/MobHeads)
+* [**PreciousStones**](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
 
 **Parches**
 * [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) **(Listo)**
