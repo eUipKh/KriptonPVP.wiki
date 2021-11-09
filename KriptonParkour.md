@@ -190,3 +190,17 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 ### * **`<usuario> [-s]`**
   * **Descripción:** Forzar a un usuario a abandonar el parkour.
   * **Permiso:** `kriptonparkour.leave.others`
+
+⠀
+
+## **`/parkourspawn`** — Permiso: `kriptonparkour.spawn`
+> Este es el comando de los tops, los argumentos son los siguientes:
+
+### * **`<parkour>`**
+  * **Descripción:** Teletransportarse al spawn del parkour ingresado.
+  * **Permiso:** `kriptonparkour.spawn`
+  * **Permiso bypass cooldown:** `kriptonparkour.spawn.bypass`
+
+### * **`<parkour> <usuario> [-s]`**
+  * **Descripción:** Teletransportar a otro usuario al spawn del parkour ingresado.
+  * **Permiso:** `kriptonparkour.spawn.others`
