@@ -42,7 +42,7 @@ Es muy simple, solo se debe ingresar al `config.yml`, buscar el módulo, cambiar
 ⠀
 
 ### **TOWNY** (Require Towny activado)
-> Este módulo se encarga de crear dos comandos, el comando `/townchat` que permite chatear con los miembros de la ciudad y el comando `/nationchat` que permite chatear con los miembros de la nación. Este módulo cuenta con un archivo separado del `config.yml` llamado `towny.yml` y solo se crea si Towny se encuentra activado. Se puede asignar el permiso `kriptonchats.towny.spy` a los staff para ver el chat de ciudades o naciones sin ser parte de ella.
+> Este módulo se encarga de crear dos comandos que permiten chatear con los miembros de la ciudad y de la nación. Este módulo cuenta con un archivo separado del `config.yml` llamado `towny.yml` y solo se crea si Towny se encuentra activado. Se puede asignar el permiso `kriptonchats.towny.spy` a los staff para ver el chat de ciudades o naciones sin ser parte de ella.
 
 ⠀
 
