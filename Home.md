@@ -2,15 +2,13 @@ Acá podrás encontrar información de los plugins oficiales de KriptonPVP, la w
 
 **NOTA:** La información sobre algunas funciones está simplificada ya que todo lo demás se encuentra en detalle en los archivos de configuración.
 
-[**Inicio**](https://github.com/eUipKh/KriptonPVP/wiki)
-
 **Propios**
 * [**KriptonLogin**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonLogin)
 * [**KriptonHub**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonHub)
-* [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore) **(Listo)**
-* [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats) **(Listo)**
+* [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore)
+* [**KriptonChats**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChats)
 * [**KriptonChest**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChest)
-* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) **(Listo)**
+* [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour)
 * [**KriptonKills**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonKills)
 * [**KriptonCreativo**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCreativo)
 
@@ -21,7 +19,7 @@ Acá podrás encontrar información de los plugins oficiales de KriptonPVP, la w
 * [**PreciousStones**](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
 
 **Parches**
-* [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) **(Listo)**
-* [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch) **(Listo)**
-* [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch) **(Listo)**
+* [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch)
+* [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch)
+* [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch)
 * [**KriptonPS**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonPS)
