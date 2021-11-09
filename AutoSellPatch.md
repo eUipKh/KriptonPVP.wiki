@@ -1,6 +1,8 @@
 # Información
 Este parche fue creado para recalcular los permisos del plugin AutoSell cada vez que expira el rango temporal `votos` o el permiso temporal `autosell.toggle` de esta forma evitar que los usuarios se queden con la función autosell indefinidamente hasta un reinicio o estos se desconecten.
 
+Todos los valores y mensajes son configurables en el archivo `config.yml` del plugin.
+
 ⠀
 
 # Comandos
