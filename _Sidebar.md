@@ -1,6 +1,6 @@
 [**Inicio**](https://github.com/eUipKh/KriptonPVP/wiki)
 
-**Pripios** (Incompleto)
+**Pripios**
 * [**KriptonLogin**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonLogin)
 * [**KriptonHub**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonHub)
 * [**KriptonCore**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCore) (Listo)
@@ -8,13 +8,13 @@
 * [**KriptonChest**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonChest)
 * [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) (Listo)
 
-**Modificados** (Incompleto)
+**Modificados**
 * [Duels](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
 * [Jackpot](https://github.com/eUipKh/KriptonPVP/wiki/Jackpot)
 * [MobHeads](https://github.com/eUipKh/KriptonPVP/wiki/MobHeads)
 * [PreciousStones](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
 
-**Parches** (Incompleto)
+**Parches**
 * [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) (Listo)
 * [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch) (Listo)
 * [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch) (Listo)
