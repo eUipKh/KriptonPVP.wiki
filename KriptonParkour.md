@@ -1,6 +1,28 @@
 # Información
 Este es el plugin que permite crear múltiples parkours en todas las modalidades, la primera versión de este plugin fue creada por IceYoukai y modificado por mi para adaptarlo a nuestro modo de funcionar, agregar más funciones y reducir el impacto al servidor.
 
+El plugin requiere de una conexión a base de datos MySQL para funcionar, toda la información se encuentra disponible en el archivo de configuración.
+
+Para poder jugar en los parkour se requiere que los usuarios tengan el permiso `kriptonparkour.can-play`, de todas formas este permiso es asignado por defecto.
+
+⠀
+
+# Carteles
+El plugin cuenta con una función de carteles para poder ver tus estadísticas y para poder teletransportarse al spawn del parkour ingresado, estos carteles se crean de la siguiente forma y requieren que el usuario que los crea tenga el permiso `kriptonparkour.create-sign`:
+
+**Formato:**
+
+![Formato](https://i.imgur.com/3A9jxDg.png)
+
+**Ejemplo:**
+
+![Ejemplo](https://i.imgur.com/tAl23zQ.png)
+
+**Completo:**
+
+![Completo](https://i.imgur.com/93SulkH.png)
+
+
 ⠀
 
 # Comandos
