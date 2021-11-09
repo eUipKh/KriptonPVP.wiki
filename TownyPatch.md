@@ -1,2 +1,4 @@
 # Información
-Este parche fue creado para que cada vez que se cree una ciudad el precio para comprar un plot sea automáticamente seteado `$100.000` de esta forma evitar los robos a parcelas si un usuario es expulsado por error.
+Este parche fue creado para que cada vez que se cree una ciudad el precio para comprar un plot sea automáticamente seteado a un valor preconfigurado de esta forma evitar los robos a parcelas si un usuario es expulsado por error de la ciudad.
+
+Todos los valores son configurables en el archivo `config.yml` del plugin.
