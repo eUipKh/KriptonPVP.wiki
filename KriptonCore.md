@@ -241,7 +241,7 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 > Comando del reinicio automático, los argumentos son los siguientes:
 
-* ### **_`Sin argumento`_**
+* ### **_`*Sin argumentos*`_**
   * **Descripción:** Ver información del próximo reinicio.
   * **Permiso:** `kriptoncore.restart`
 
