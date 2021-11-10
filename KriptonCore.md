@@ -277,10 +277,6 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
   * **Descripción:** Ver información de los votos.
   * **Permiso:** `kriptoncore.vote`
 
-* ### **`party`**
-  * **Descripción:** Ver el estado del vote party.
-  * **Permiso:** `kriptoncore.vote`
-
 * ### **`fake [usuario]`**
   * **Descripción:** Crear un voto falso en el servidor.
   * **Permiso:** `kriptoncore.vote.fake`
