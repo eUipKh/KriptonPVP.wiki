@@ -11,6 +11,7 @@ Acá podrás encontrar información de los plugins oficiales de KriptonPVP, la w
 * [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour)
 * [**KriptonKills**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonKills)
 * [**KriptonCreativo**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCreativo)
+* [**HoloPlaceholder**](https://github.com/eUipKh/KriptonPVP/wiki/HoloPlaceholder)
 
 **Modificados**
 * [**Duels**](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
