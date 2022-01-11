@@ -9,6 +9,7 @@
 * [**KriptonParkour**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonParkour) **(Listo)**
 * [**KriptonKills**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonKills)
 * [**KriptonCreativo**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonCreativo)
+* [**HoloPlaceholders**](https://github.com/eUipKh/KriptonPVP/wiki/HoloPlaceholders)
 
 **Modificados**
 * [**Duels**](https://github.com/eUipKh/KriptonPVP/wiki/Duels)
