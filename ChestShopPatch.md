@@ -1,5 +1,5 @@
 # Información
-Este parche fue creado con el fin de evitar las estafas en cofre usando el plugin ChestShop, para ello cada vez que se compra en una tienda de cofre primero se debe ejecutar un comando para habilitar las compras por 5 minutos.
+Este parche fue creado con el fin de evitar las estafas en cofre usando el plugin ChestShop, para ello cada vez que se compra en una tienda de cofre primero se debe ejecutar un comando para habilitar las compras por 1 minuto.
 
 ⠀
 
