@@ -14,6 +14,10 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 ## **`/habilitarcomprascofres`** — Permiso: `chestshoppatch.use`
 > Este es el comando principal del plugin, los argumentos son los siguientes:
 
-### * **`<usuario> [true]`**
-  * **Descripción:** Revisar si el usuario tiene autosell activado, usar **_true_** al final para recalcular.
+### * **`*Sin argumentos*`**
+  * **Descripción:** Habilitar las compras en tiendas de cofres.
   * **Permiso:** `autosellpatch.use`
+
+### * **`[usuario]`**
+  * **Descripción:** Habilitar las compras en tiendas de cofres a otro usuario.
+  * **Permiso:** `autosellpatch.others`
