@@ -19,6 +19,7 @@
 
 **Parches**
 * [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch) **(Listo)**
+* [**ChestShopPatch**](https://github.com/eUipKh/KriptonPVP/wiki/ChestShopPatch) **(Listo)**
 * [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch) **(Listo)**
 * [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch) **(Listo)**
 * [**KriptonPS**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonPS) **(Listo)**
