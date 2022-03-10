@@ -3,6 +3,33 @@ Este parche fue creado para agregar nuevas funciones al plugin PreciousStones, c
 
 ⠀
 
+# Módulos
+El plugin se encuentra dividido en módulos, como fue mencionado al inicio esto no es más que una simple guía ya que la información mas detallada e importante se encuentra documentada en los archivos de configuración.
+
+⠀
+
+## **Ahora una breve descripción de las funciones de cada uno de los módulos:**
+
+### **SIGNS**
+> Este módulo permite vender protecciones mediante carteles, el formatos para crear un cartel es el siguiente:
+
+⠀
+
+### **LIST**
+> Este modulo permite a los usuarios ver información de sus protecciones en el mundo en el que se encuentra.
+
+⠀
+
+### **TELEPORT**
+> Este modulo permite a los usuarios teletransportarse sobre sus protecciones, si los bloques sobre la protección no son pasables los usuarios pueden forzar el teletransporte.
+
+⠀
+
+### **FLAGS**
+> Este modulo permite a los usuarios ver y modificar las flags actuales de la protección en la que se encuentran, también es posible mediante un permiso editar protecciones ajenas.
+
+⠀
+
 # Comandos
 Antes de comenzar aclarar unos puntos importantes para entender el significado de algunos argumentos:
 
