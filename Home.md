@@ -19,8 +19,9 @@ Acá podrás encontrar información de los plugins oficiales de KriptonPVP, la w
 * [**MobHeads**](https://github.com/eUipKh/KriptonPVP/wiki/MobHeads)
 * [**PreciousStones**](https://github.com/eUipKh/KriptonPVP/wiki/PreciousStones)
 
-**Parches**
+**Parches o dependencias**
 * [**AutoSellPatch**](https://github.com/eUipKh/KriptonPVP/wiki/AutoSellPatch)
 * [**TownyPatch**](https://github.com/eUipKh/KriptonPVP/wiki/TownyPatch)
 * [**SilkSpawnersPatch**](https://github.com/eUipKh/KriptonPVP/wiki/SilkSpawnersPatch)
 * [**KriptonPS**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonPS)
+* [**KriptonBoveda**](https://github.com/eUipKh/KriptonPVP/wiki/KriptonBoveda)
