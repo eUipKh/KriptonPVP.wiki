@@ -13,6 +13,18 @@ El plugin se encuentra dividido en módulos, como fue mencionado al inicio esto 
 ### **SIGNS**
 > Este módulo permite vender protecciones mediante carteles, el formatos para crear un cartel es el siguiente:
 
+**Formato:**
+
+![Formato](https://i.imgur.com/3A9jxDg.png)
+
+**Ejemplo:**
+
+![Ejemplo](https://i.imgur.com/tAl23zQ.png)
+
+**Completo:**
+
+![Completo](https://i.imgur.com/93SulkH.png)
+
 ⠀
 
 ### **LIST**
