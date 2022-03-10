@@ -15,15 +15,15 @@ El plugin se encuentra dividido en módulos, como fue mencionado al inicio esto 
 
 **Formato:**
 
-![Formato](https://i.imgur.com/3A9jxDg.png)
+![Formato](https://i.imgur.com/.png)
 
 **Ejemplo:**
 
-![Ejemplo](https://i.imgur.com/tAl23zQ.png)
+![Ejemplo](https://i.imgur.com/.png)
 
 **Completo:**
 
-![Completo](https://i.imgur.com/93SulkH.png)
+![Completo](https://i.imgur.com/.png)
 
 ⠀
 
