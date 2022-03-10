@@ -1,3 +1,4 @@
+# Información
 Este parche fue creado para asignar un porcentaje de dropeo a la hora de romper algún spawner, estos actualmente se configuran mediante los [metas de LuckPerms](https://luckperms.net/wiki/Meta-Commands#lp-usergroup-usergroup-meta-set-key-value-context) utilizando el meta `kriptoncore-spawner`.
 
 ⠀
