@@ -47,86 +47,86 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`reload`**
   * **Descripción:** Recargar las configuraciones del plugin.
-  * **Permiso:** `kriptonparkour.core.reload`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`list`**
   * **Descripción:** Ver todos los parkours creados.
-  * **Permiso:** `kriptonparkour.core.list`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`info <parkour>`**
   * **Descripción:** Ver la información del parkour.
-  * **Permiso:** `kriptonparkour.core.info`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`create <parkour>`**
   * **Descripción:** Crear un parkour con la id ingresada.
-  * **Permiso:** `kriptonparkour.core.create`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`remove <parkour>`**
   * **Descripción:** Remover el parkour con la id ingresada.
-  * **Permiso:** `kriptonparkour.core.remove`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`toggle <parkour>`**
   * **Descripción:** Habilitar o deshabilitar el parkour ingresado
-  * **Permiso:** `kriptonparkour.core.toggle`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`players <parkour>`**
   * **Descripción:** Ver los jugadores del parkour ingresado.
-  * **Permiso:** `kriptonparkour.core.players`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setname <parkour> <nombre>`**
   * **Descripción:** Cambiar el nombre visible del parkour.
-  * **Permiso:** `kriptonparkour.core.setname`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setcooldown <parkour> <minutos>`**
   * **Descripción:** Cambiar el tiempo de espera para los premios del parkour.
-  * **Permiso:** `kriptonparkour.core.setcooldown`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setfireworks <parkour> <número>`**
   * **Descripción:** Asignar la cantidad de fireworks que se lanzan al para el parkour.
-  * **Permiso:** `kriptonparkour.core.setfireworks `
+  * **Permiso:** `kriptonparkour.core `
 
 * ### **`setbroadcast <parkour> <true/false>`**
   * **Descripción:** Cambiar si el parkour debería o no anunciar cada vez que es completado.
-  * **Permiso:** `kriptonparkour.core.setbroadcast`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`sethologram <parkour>`**
   * **Descripción:** Colocar el holograma de tops del parkour en el lugar que estas parado.
-  * **Permiso:** `kriptonparkour.core.sethologram`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`removehologram <parkour>`**
   * **Descripción:** Eliminar el holograma de tops del parkour ingresado.
-  * **Permiso:** `kriptonparkour.core.removehologram`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setstart <parkour>`**
   * **Descripción:** Colocar el inicio del parkour en el lugar que estas parado.
   * **Nota:** Es importante que mires a la dirección correcta ya que este será checkpoint inicial.
-  * **Permiso:** `kriptonparkour.core.setstart`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setend <parkour>`**
   * **Descripción:** Colocar el final del parkour en el lugar que estas parado.
-  * **Permiso:** `kriptonparkour.core.setend`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`addcheckpoint <parkour>`**
   * **Descripción:** Agregar un checkpoint al parkour en el lugar que estas parado.
   * **Nota:** Es importante que mires a la dirección correcta ya que esa será utilizada para el teletransporte.
-  * **Permiso:** `kriptonparkour.core.addcheckpoint`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`setcheckpoint <parkour> <número>`**
   * **Descripción:** Modificar el checkpoint del parkour al lugar estas parado.
   * **Nota:** Es importante que mires a la dirección correcta ya que esa será utilizada para el teletransporte.
-  * **Permiso:** `kriptonparkour.core.setcheckpoint`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`removecheckpoint <parkour> <número>`**
   * **Descripción:** Remover el checkpoint ingresado del parkour.
-  * **Permiso:** `kriptonparkour.core.removecheckpoint`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`addreward <parkour> <reward>`**
   * **Descripción:** Vincular el reward ya creado con el parkour.
-  * **Permiso:** `kriptonparkour.core.addreward`
+  * **Permiso:** `kriptonparkour.core`
 
 * ### **`removereward <parkour> <reward>`**
   * **Descripción:** Desvincular el reward ya creado con el parkour.
-  * **Permiso:** `kriptonparkour.core.addreward`
+  * **Permiso:** `kriptonparkour.core`
 
 ⠀
 
@@ -139,40 +139,40 @@ Ahora pasamos a revisar el listado completo de comandos disponibles en el plugin
 
 * ### **`list`**
   * **Descripción:** Ver todos los rewards creados.
-  * **Permiso:** `kriptonparkour.reward.list`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`info <reward>`**
   * **Descripción:** Ver la información del reward.
-  * **Permiso:** `kriptonparkour.reward.info`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`create <reward>`**
   * **Descripción:** Crear un reward con la id ingresada.
-  * **Permiso:** `kriptonparkour.reward.create`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`remove <reward>`**
   * **Descripción:** Remover el reward con la id ingresada.
-  * **Permiso:** `kriptonparkour.reward.remove`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`toggle <reward>`**
   * **Descripción:** Habilitar o deshabilitar el reward ingresado.
-  * **Permiso:** `kriptonparkour.reward.toggle`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`setfirsttime <reward> <true/false>`**
   * **Descripción:** Cambiar si el reward solo debe ser asignado si el parkour se completa por primera vez.
-  * **Permiso:** `kriptonparkour.reward.setfirsttime`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`setchance <reward> <número del 1.0 al 100.0>`**
   * **Descripción:** Asignar el chance de poder ganar este reward.
-  * **Permiso:** `kriptonparkour.reward.setchance`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`setchance <reward> <número del 1.0 al 100.0>`**
   * **Descripción:** Asignar el chance de poder ganar este reward.
-  * **Permiso:** `kriptonparkour.reward.setchance`
+  * **Permiso:** `kriptonparkour.reward`
 
 * ### **`setcommand <reward> <comando>`**
   * **Descripción:** Asignar el comando que será ejecutado al conseguir este reward.
   * **Nota:** La variable {PLAYER} se reemplaza por el nombre del usuario.
-  * **Permiso:** `kriptonparkour.reward.setcommand`
+  * **Permiso:** `kriptonparkour.reward`
 
 ⠀
 
